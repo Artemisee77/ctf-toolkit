@@ -1,0 +1,15 @@
+# Rust build artifacts
+rust-tools/flaghunt/target/
+
+# Python virtualenvs & caches
+python-tools/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# OS & editor files
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
