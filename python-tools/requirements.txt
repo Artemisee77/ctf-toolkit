@@ -1,0 +1,3 @@
+# Optional Python packages for CTF scripts (core tools use Python stdlib)
+# requests
+# pycryptodome
